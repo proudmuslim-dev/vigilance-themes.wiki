@@ -38,3 +38,7 @@ Documentation for making your own themes is coming soon.
 For users, there is currently no way to use these themes. You will be able to use and modify them as you please once Sk1er LLC releases ModCore 2, and there is no ETA available for that.
 
 For developers, you can navigate to the [Vigilance](https://github.com/Sk1erLLC/Vigilance) project's repository and include it in your mod. If you need help, please join [Sk1er's Discord](https://sk1er.club/discord) and ask in `#elementa-vigilance`.
+
+- How can I add more themes or improve upon existing ones?
+
+You can check out our [contributing guidelines](https://github.com/proudmuslim-dev/vigilance-themes/wiki/Contributing) to get started. We're glad you want to help, and appreciate all the support we can get :).
