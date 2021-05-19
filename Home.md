@@ -39,6 +39,8 @@ For users, there is currently no way to use these themes. You will be able to us
 
 For developers, you can navigate to the [Vigilance](https://github.com/Sk1erLLC/Vigilance) project's repository and include it in your mod. If you need help, please join [Sk1er's Discord](https://sk1er.club/discord) and ask in `#elementa-vigilance`.
 
+**NOTE:** Vigilance themes are global, and you can't set per-gui themes. It is not recommended to overwrite the user's theme to get them to use a certain color palette.
+
 - How can I add more themes or improve upon existing ones?
 
 You can check out our [contributing guidelines](https://github.com/proudmuslim-dev/vigilance-themes/wiki/Contributing) to get started. We're glad you want to help, and appreciate all the support we can get :).
